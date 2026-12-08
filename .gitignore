@@ -1,0 +1,12 @@
+# SSH keys and credentials
+docker/keys/
+*.pem
+*.key
+
+# Ansible
+*.retry
+*.vault
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,16 @@
+services:
+  node1:
+    build: .
+    container_name: ansible-node1
+    hostname: node1
+    command: /usr/sbin/sshd -D
+    ports:
+      - "2221:22"
+
+  node2:
+    build: .
+    container_name: ansible-node2
+    hostname: node2
+    command: /usr/sbin/sshd -D
+    ports:
+      - "2223:22"
